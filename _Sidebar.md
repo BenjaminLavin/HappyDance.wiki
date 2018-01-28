@@ -5,5 +5,4 @@
 * [Sprint 1](https://github.com/blavin/HappyDance/wiki/Sprint-1)
     * [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
     * [Use Cases](https://github.com/blavin/HappyDance/wiki/Use-Cases)
-    * [User Stories](https://github.com/blavin/HappyDance/wiki/User-Stories)
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
