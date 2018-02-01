@@ -1,6 +1,6 @@
 # HappyDance
 
 **Meetings**
-- [Jan 17](MeetingMinutes/01-jan17.txt)
-- [Jan 19](MeetingMinutes/02-jan19.txt)
-- [Jan 26](MeetingMinutes/03-jan26.txt)
+- [Jan 17](https://github.com/blavin/HappyDance/wiki/Jan-17th)
+- [Jan 19](https://github.com/blavin/HappyDance/wiki/Jan-19th)
+- [Jan 26](https://github.com/blavin/HappyDance/wiki/Jan-26th)
