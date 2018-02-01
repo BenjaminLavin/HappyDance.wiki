@@ -6,12 +6,12 @@ The first screen allows the researcher to enter new information about the partic
 
 ## Dance Screen:
 
-The dance screen displays an avatar dancing along to a provided soundtrack in front of a selected background, with exit options available to the researcher. Allows the completion of UC2.
+The dance screen displays an avatar dancing along to a provided soundtrack in front of a selected background, with exit options available to the researcher. Allows the completion of UC2 and UC3 to be done in the back end.
 
 ![dance](https://github.com/blavin/HappyDance/blob/master/Documents/Dance2.png)
 
 
 ## Completion Screen:
-Upon completion of the dance the participant is again presented with a scale to rank their current happiness levels, where the researcher can enter the final information before resetting to the welcome screen.
+Upon completion of the dance the participant is again presented with a scale to rank their current happiness levels, where the researcher can enter the final information before resetting to the welcome screen. Allows the completion of UC4 
 
 ![post](https://github.com/blavin/HappyDance/blob/master/Documents/Post2.png)
