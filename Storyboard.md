@@ -1,6 +1,6 @@
 
-[[https://github.com/blavin/HappyDance/tree/master/Documents/launcher.png|alt=DanceLaunch]]
+[[/Documents/launcher.png]]
 
-[[https://github.com/blavin/HappyDance/tree/master/Documents/Dancing scene.png|alt=DanceMain]]
+[[Documents/Dancing scene.png]]
 
-[[https://github.com/blavin/HappyDance/tree/master/Documents/Post Dance mood.png|alt=DancePost]]
+[[Documents/Post Dance mood.png]]
