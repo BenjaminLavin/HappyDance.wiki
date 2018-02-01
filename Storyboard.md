@@ -6,7 +6,7 @@ The first screen allows the researcher to enter new information about the partic
 
 ## Dance Screen:
 
-The dance screen displays an avatar dancing along to a provided soundtrack, with exit options. 
+The dance screen displays an avatar dancing along to a provided soundtrack in front of a selected background, with exit options available to the researcher. 
 
 ![dance](https://github.com/blavin/HappyDance/blob/master/Documents/Dance2.png)
 
