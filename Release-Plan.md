@@ -1,1 +1,1 @@
-Release plan goes here
+[Link to Gantt Chart on Google Docs](https://drive.google.com/open?id=1DERSPw1WGAjMtJDuMifX9f2EWD1Vj9Gs7ZHgnM5a5Tg)
