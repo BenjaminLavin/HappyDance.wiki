@@ -71,5 +71,5 @@
 ||3. Researcher happiness level into the system
 ||4. Researcher presses done button
 |Exception Path|1. EP1
-2. EP2
+||2. EP2
 |Test| TDB
