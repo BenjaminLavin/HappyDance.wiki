@@ -1,4 +1,4 @@
-Description:
+## Description:
 
 "Happy Dance" is a windows based kinect/unity application for the intended purpose of creating a quick setup dance demonstration through displaying a continuously running of a “happy dance”, while recording information about participants actions and names.
 
@@ -29,7 +29,7 @@ Unity - Is a third party software used to develop both three-dimensional and two
 
 
 
-Similar Products:
+## Similar Products:
 
 Kinect Tai Chi - A CMPUT 401 Project created fall of 2015 requiring the participant to match a series of Tai Chi poses.
 
