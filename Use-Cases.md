@@ -17,13 +17,13 @@
 |Preconditions:|System must be presenting the main menu
 |Postconditions:|Dance session will begin
 |Input:|Researcher enters user's age, gender, and happiness level
-Output:|System screen transitions to dance session
-Normal Execution Path|1. User approaches happy dance station
+|Output:|System screen transitions to dance session
+|Normal Execution Path:|1. User approaches happy dance station
 ||2. Researcher asks user for age, gender, and happiness level
 ||3. Researcher enters user's age, gender, and happiness level into the system
 ||4. Researcher presses play button
-Exception Path :|1. EP1
-Test| TDB
+|Exception Path :|1. EP1
+|Test| TDB
 
 UC2||
 |-----|----|
