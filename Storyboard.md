@@ -1,11 +1,13 @@
 ## Welcome Screen:
 
 The first screen allows the researcher to enter new information about the participant before starting the dance.
+
 ![launcher](https://github.com/blavin/HappyDance/blob/master/Documents/launcher2.png)
 
 ## Dance Screen:
 
 The dance screen displays an avatar dancing along to a provided soundtrack, with exit options. 
+
 ![dance](https://github.com/blavin/HappyDance/blob/master/Documents/Dance2.png)
 
 
