@@ -2,6 +2,7 @@
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
     * [Jan 19th](https://github.com/blavin/HappyDance/wiki/Jan-19th)
+    * [Jan 26th](https://github.com/blavin/HappyDance/wiki/Jan-26th)
 * [Sprint 1](https://github.com/blavin/HappyDance/wiki/Sprint-1)
     * [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
     * [Use Cases](https://github.com/blavin/HappyDance/wiki/Use-Cases)
