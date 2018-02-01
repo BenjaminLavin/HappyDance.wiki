@@ -1,6 +1,11 @@
+[[HappyDance/Documents/launcher.png||alt=launcher]]
 
-[[/Documents/launcher.png]]
+[[HappyDance/Documents/Dancing scene.png|alt=dance]]
 
-[[Documents/Dancing scene.png]]
+![launcher](HappyDance/Documents/launcher.png)
 
-[[Documents/Post Dance mood.png]]
+![dance](HappyDance/Documents/Dancing scene.png)
+
+![post](HappyDance/Documents/Post Dance mood.png)
+
+[[HappyDance/Documents/Post Dance mood.png|alt=postdancemood]]
