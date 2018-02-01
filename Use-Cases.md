@@ -25,8 +25,8 @@
 |Exception Path|1. EP1
 |Test| TDB
 
-UC2||
-|-----|----|
+|UC2|   |
+|---|---|
 |Use case name|System tracks user poses
 |Triggering event|System starts dance session
 |Brief description|As the user dances, the system will track how accurately the user's poses are to the presented poses on screen
