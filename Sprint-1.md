@@ -4,7 +4,9 @@
 
 ***
 
-
-* [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
 * [Use Cases](https://github.com/blavin/HappyDance/wiki/Use-Cases)
+* [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
+* [UML Diagram](https://github.com/blavin/HappyDance/wiki/UML-Diagram)
 * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
+* [Glossary](https://github.com/blavin/HappyDance/wiki/Glossary)
+* [References](https://github.com/blavin/HappyDance/wiki/References)
