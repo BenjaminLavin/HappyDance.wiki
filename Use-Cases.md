@@ -1,8 +1,8 @@
 ## Exception Paths
 |Name|Exception Path|
 |----|--------------|
-|EP1|1. [User](https://github.com/blavin/HappyDance/wiki/Glossary#U) does not know/refuses to provide information 
-|   |1.1 [Researcher](https://github.com/blavin/HappyDance/wiki/Glossary#R) submits any values
+|EP1|1. [User](https://github.com/blavin/HappyDance/wiki/Glossary#u) does not know/refuses to provide information 
+|   |1.1 [Researcher](https://github.com/blavin/HappyDance/wiki/Glossary#r) submits any values
 |   |1.2 After the dance session, researcher cancels the record so that information is not stored
 |EP2| 1. User walks away
 |   | 1.1 Researcher presses close button to reset to main menu|
@@ -32,8 +32,8 @@
 |Brief description|As the user dances, the system will track how accurately the user's poses are to the presented poses on screen
 |Actors|User, System
 |Preconditions|Researcher has entered user info
-|Input|User dance moves via [kinect](https://github.com/blavin/HappyDance/wiki/Glossary#K)
-|Output|Match/no match record for each pose on [csv](https://github.com/blavin/HappyDance/wiki/Glossary#C) file
+|Input|User dance moves via [kinect](https://github.com/blavin/HappyDance/wiki/Glossary#k)
+|Output|Match/no match record for each pose on [csv](https://github.com/blavin/HappyDance/wiki/Glossary#c) file
 |Normal Execution Path|1. System presents happy dance on screen
 ||2. User begins dancing
 ||3. System monitors user dance moves via kinect and performs analysis on user joints to determine if user is performing correct pose
