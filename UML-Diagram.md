@@ -1,0 +1,1 @@
+![UML Diagram](https://github.com/blavin/HappyDance/blob/master/Documents/HappyDancesUML.png)
