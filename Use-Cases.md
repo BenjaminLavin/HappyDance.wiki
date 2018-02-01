@@ -1,42 +1,42 @@
 ## Exception Paths
 |Name|Exception Path|
 |----|--------------|
-|EP1|1.There are no questions found 
-|   |1.1 System displays to user “No questions to display”|
+|EP1|1.User does not know/refuses to provide information 
+|   |1.1 Researcher submits any values
+|   |1.2 After the dance session, researcher cancels the record so that information is not stored
 |EP2| 1.Server is down
 |   | 1.1 System displays to user "Cant connect to server"*|
 
 ## Use Cases
 |UC1|   |
 |---|---|
-|Use case name:|Browse questions
-|Triggering event:|Actor wants to view question list
-|Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
-|Actors:|User, Author
-|Preconditions:|Server must be available
-|Postconditions:|System must display question list
-|Input:| User tells system to load questions
-Output:|System displays question list on screen, latest/newest by default
-Normal Execution Path|1. Actor opens application
-||2. System loads list of questions, latest/newest by default
-||3. System displays questions, latest/newest by default
-Exception Path :|2. EP1
-||2. EP2
-Test Description| Tests visibility of listview of questions
-||Tests adding question adds to listview in UI
-Test Source |[MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java) 
+|Use case name:|Enter user information
+|Triggering event:|User wants to participate in the happy dance
+|Brief description:|Allows researcher to enter user information in order to begin the dance session
+|Actors:|User, Researcher, System
+|Preconditions:|System must be presenting the main menu
+|Postconditions:|Dance session will begin
+|Input:|Researcher enters user's age, gender, and happiness level
+Output:|System screen transitions to dance session
+Normal Execution Path|1. User approaches happy dance station
+||2. Researcher asks user for age, gender, and happiness level
+||3. Researcher enters user's age, gender, and happiness level into the system
+||4. Researcher presses play button
+Exception Path :|1. EP1
+Test| TDB
 
 UC2||
 |-----|----|
-Use case name:|View question details
-Triggering event:|Actor wants to view details of a question
-Brief description:|Allows User to view the details of a question, eg. body text of the question
-Actors:|User, Author
-Input:|Actor selects a question from the question list
-Output:|Displays details of selected question
-Normal Execution Path|1. Actor invokes UC1
-||2. Actor selects a question to view details
-||3. System loads the selected question and the details
+Use case name:|System tracks user poses
+Triggering event:|System starts dance session
+Brief description:|As the user dances, the system will track how accurately the user's poses are to the presented poses on screen
+Actors:|User, System
+Preconditions:|System must be presenting the main menu
+Input:|User dance moves via kinect
+Output:|Match/no match record for each pose on CSV
+Normal Execution Path|1. System presents happy dance on screen
+||2. User dances and tries to match the dance poses
+||3. System monitors user dance moves via kinect and performs analysis on user joints to determine if user is performing correct pose
 ||4. System displays all details of selected question
 ||5. System saves read questions to cache
 Exception Path :|3. EP1
