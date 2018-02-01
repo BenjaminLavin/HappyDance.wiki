@@ -1,7 +1,7 @@
 
-![launcher](HappyDance/Documents/launcher.png)
+![launcher](https://github.com/blavin/HappyDance/blob/master/Documents/launcher.png)
 
-![dance](HappyDance/Documents/Dance.png)
+![dance](https://github.com/blavin/HappyDance/blob/master/Documents/Dance.png)
 
-![post](HappyDance/Documents/Post.png)
+![post](https://github.com/blavin/HappyDance/blob/master/Documents/Post.png)
 
