@@ -5,12 +5,12 @@
 |   |1.1 [Researcher](https://github.com/blavin/HappyDance/wiki/Glossary#r) submits any values
 |   |1.2 After the dance session, researcher cancels the record so that information is not stored
 |EP2| 1. User walks away
-|   | 1.1 Researcher presses close button to reset to main menu|
+|   | 1.1 Researcher presses close button to reset to main menu
 
 ## Use Cases
 |UC1|   |
 |---|---|
-|Use case name|Enter user information
+|Use case name|Enter initial user information
 |Triggering event|User wants to participate in the happy dance
 |Brief description|Allows researcher to enter user information in order to begin the dance session
 |Actors|User, Researcher, System
@@ -25,13 +25,28 @@
 |Exception Path|1. EP1
 |Test| TDB
 
+
 |UC2|   |
+|---|---|
+|Use case name|System plays [happy dance](https://github.com/blavin/HappyDance/wiki/Glossary#h)
+|Triggering event|Researcher presses play button
+|Brief description|The system presents an avatar performing a happy dance for the user to follow
+|Actors|User, System, Researcher
+|Preconditions|Researcher has entered user info
+|Output|Video of avatar performing happy dance with accompanying music
+|Normal Execution Path|1. System presents happy dance video with music
+||2. Once video has ended, system transitions to end screen
+|Exception Path|1. EP2
+|Test| TDB
+
+
+|UC3|   |
 |---|---|
 |Use case name|System tracks user poses
 |Triggering event|System starts dance session
 |Brief description|As the user dances, the system will track how accurately the user's poses are to the presented poses on screen
 |Actors|User, System
-|Preconditions|Researcher has entered user info
+|Preconditions|UC2
 |Input|User dance moves via [kinect](https://github.com/blavin/HappyDance/wiki/Glossary#k)
 |Output|Match/no match record for each pose on [csv](https://github.com/blavin/HappyDance/wiki/Glossary#c) file
 |Normal Execution Path|1. System presents happy dance on screen
@@ -39,4 +54,22 @@
 ||3. System monitors user dance moves via kinect and performs analysis on user joints to determine if user is performing correct pose
 ||4. System records match/no match for each pose along with overall match percentage on csv file
 |Exception Path|1. EP2
+|Test| TDB
+
+
+|UC4|   |
+|---|---|
+|Use case name|Enter final user information
+|Triggering event|User has completed happy dance
+|Brief description|Allows researcher to enter final user information in order to complete session
+|Actors|User, Researcher, System
+|Preconditions|System must be presenting the final menu
+|Postconditions|System will reset to main menu
+|Input|Researcher enters user's post dance happiness level
+|Output|System updates csv file with post dance happiness level
+|Normal Execution Path|1. Researcher asks user for happiness level
+||3. Researcher happiness level into the system
+||4. Researcher presses done button
+|Exception Path|1. EP1
+2. EP2
 |Test| TDB
