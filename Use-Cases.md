@@ -33,10 +33,9 @@
 |Actors|User, System
 |Preconditions|System must be presenting the main menu
 |Input|User dance moves via kinect
-|Output|Match/no match record for each pose on csv file
+|Output|Match/no match record for each pose on [csv](https://github.com/blavin/HappyDance/wiki/Glossary) file
 |Normal Execution Path|1. System presents happy dance on screen
 ||3. System monitors user dance moves via kinect and performs analysis on user joints to determine if user is performing correct pose
 ||4. System records match/no match for each pose along with overall match percentage on csv file
 |Exception Path|1. EP2
 |Test| TDB
-
