@@ -18,7 +18,7 @@
 |Postconditions|Dance session will begin
 |Input|Researcher enters user's age, gender, and happiness level
 |Output|System screen transitions to dance session
-|Normal Execution Path|1. User approaches happy dance (station)[https://github.com/blavin/HappyDance/wiki/Glossary#S]
+|Normal Execution Path|1. User approaches happy dance [station](https://github.com/blavin/HappyDance/wiki/Glossary#s)
 ||2. Researcher asks user for age, gender, and happiness level
 ||3. Researcher enters user's age, gender, and happiness level into the system
 ||4. Researcher presses play button
