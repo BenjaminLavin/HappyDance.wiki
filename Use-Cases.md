@@ -68,8 +68,8 @@
 |Input|Researcher enters user's post dance happiness level
 |Output|System updates csv file with post dance happiness level
 |Normal Execution Path|1. Researcher asks user for happiness level
-||3. Researcher happiness level into the system
-||4. Researcher presses done button
+||2. Researcher happiness level into the system
+||3. Researcher presses done button
 |Exception Path|1. EP1
 ||2. EP2
 |Test| TDB
