@@ -6,12 +6,24 @@ This system will be presented as part of a pop-up museum aimed at preschool chil
 
 Glossary:
 
+
+## H:
 Happy Dance - A dance designed to be included happy inducing movements. 
 
+
+## K:
+Kinect - A hardware web cam based component released by Microsoft with the ability to record movement or motion.
+
+
+## P:
 Participant - A non-affiliated 2-8 year old recreating the happy dance.
 
-Kinect - A Hardware web cam based component released by Microsoft to record movement or motion.
+Pop-up museum - A label to describe the entirety of the project's setup: the program, the hardware, and the space required.  
 
+## R:
+Researcher - An affiliated personal tasked with inputting into the program and managing the participants. 
+
+## U:
 Unity - Is a third party software used to develop both three-dimensional and two-dimensional games. In our case used to render and understand the avatars and participants dance move. 
 
 
@@ -19,5 +31,6 @@ Unity - Is a third party software used to develop both three-dimensional and two
 
 Similar Products:
 
+Kinect Tai Chi - A CMPUT 401 Project created fall of 2015 requiring the participant to match a series of Tai Chi poses.
 
 
