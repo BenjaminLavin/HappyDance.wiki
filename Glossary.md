@@ -1,6 +1,3 @@
-Glossary:
-
-
 ## H:
 Happy Dance - A dance designed to be included happy inducing movements. 
 
