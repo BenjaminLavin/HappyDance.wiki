@@ -23,3 +23,56 @@ Fifth Dance Move:
 [https://streamable.com/gdjg2](https://streamable.com/gdjg2)
 Description: Not sure what shes doing, jerky side movements. 
 
+Animation Style:
+
+[https://www.youtube.com/watch?v=F7aHZZlI9bQ](https://www.youtube.com/watch?v=F7aHZZlI9bQ)
+0:17 - 0:20, flat hands swaying side to side
+0:22 - 0:25, one leg jumping with opposite hands raising
+
+[https://www.youtube.com/watch?v=jjkYHr94wnc](https://www.youtube.com/watch?v=jjkYHr94wnc)
+0:27 - 0:31 Step touch and clap overhead
+0:51 - 0:53 Snap fingers, bends knees
+
+[https://www.youtube.com/watch?v=oZhwagxWzOc](https://www.youtube.com/watch?v=oZhwagxWzOc)
+0:02 - 0:20, swirling hands to elbow pose
+
+Rough timeline?
+
+0:00 - 0:30 
+- get placed
+- introduction one part move(eg. clapping hands, something easy) 
+- introduction another range of function ( clapping hands with hips, or raised/lower elevation clapping) 
+- another move, more complicated, two parts? 
+
+0:30 - 1:00
+- introduce leg movements(eg. swaying side to side) 
+- introduce leg movements with hand movements ( swaying with clapping)
+- introduce complicated move
+
+1:00 - 1:30
+- combine parts ( raise clapping with leg movement)
+- introduce jumping 
+- final complicated move
+
+1:30 - 1:45 
+- Freestyle ?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
