@@ -36,6 +36,13 @@ Animation Style:
 [https://www.youtube.com/watch?v=oZhwagxWzOc](https://www.youtube.com/watch?v=oZhwagxWzOc)
 0:02 - 0:20, swirling hands to elbow pose
 
+[https://www.youtube.com/watch?v=08o6Z8PjTMM](https://www.youtube.com/watch?v=08o6Z8PjTMM)
+0:16 - 0:23, bear walking
+
+[https://www.youtube.com/watch?v=aSGlLLQlwC8](https://www.youtube.com/watch?v=aSGlLLQlwC8)
+1:09 - 1:14, hops with falling arms 
+1:46 - 1:52, shuffling with flat arm raises/falls
+
 Rough timeline?
 
 0:00 - 0:30 
