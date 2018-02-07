@@ -23,8 +23,6 @@ Fifth Dance Move:
 [https://streamable.com/gdjg2](https://streamable.com/gdjg2)
 Description: Not sure what shes doing, jerky side movements. 
 
-Animation Style:
-
 [https://www.youtube.com/watch?v=F7aHZZlI9bQ](https://www.youtube.com/watch?v=F7aHZZlI9bQ)
 0:17 - 0:20, flat hands swaying side to side
 0:22 - 0:25, one leg jumping with opposite hands raising
