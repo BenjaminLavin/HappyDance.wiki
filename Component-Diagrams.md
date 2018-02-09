@@ -1,5 +1,5 @@
 
-![Software Component Diagram](https://github.com/blavin/HappyDance/blob/master/Documents/img/Software-Component-Diagram.png)
+![Software Component Diagram](https://github.com/blavin/HappyDance/blob/master/Documents/img/Software-Component-Diagram2.png)
 
 1. Use Kinect API to record dance using Kinect device
 2. Use Posture Editor V2 with movement coords to create animation sequence on blender model
