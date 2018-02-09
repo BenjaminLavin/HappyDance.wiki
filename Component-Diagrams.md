@@ -1,0 +1,1 @@
+![Kinect-Component.png](Kinect-Component.png)
