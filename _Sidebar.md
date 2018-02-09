@@ -11,4 +11,6 @@
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
     * [Jan 19th](https://github.com/blavin/HappyDance/wiki/Jan-19th)
     * [Jan 26th](https://github.com/blavin/HappyDance/wiki/Jan-26th)
+    * [Feb 2nd](https://github.com/blavin/HappyDance/wiki/Feb-2nd)
+    * [Feb 6th](https://github.com/blavin/HappyDance/wiki/Feb-6th)
 * [Grades](https://github.com/blavin/HappyDance/wiki/Grades)
