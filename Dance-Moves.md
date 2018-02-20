@@ -24,22 +24,22 @@ Fifth Dance Move:
 Description: Not sure what shes doing, jerky side movements. 
 
 [https://www.youtube.com/watch?v=F7aHZZlI9bQ](https://www.youtube.com/watch?v=F7aHZZlI9bQ)
-0:17 - 0:20, flat hands swaying side to side
-0:22 - 0:25, one leg jumping with opposite hands raising
+0:17 - 0:20, flat hands swaying side to side [https://streamable.com/hn2xf](https://streamable.com/hn2xf)
+0:22 - 0:25, one leg jumping with opposite hands raising [https://streamable.com/0ry8a](https://streamable.com/0ry8a)
 
 [https://www.youtube.com/watch?v=jjkYHr94wnc](https://www.youtube.com/watch?v=jjkYHr94wnc)
-0:27 - 0:31 Step touch and clap overhead
-0:51 - 0:53 Snap fingers, bends knees
+0:27 - 0:31 Step touch and clap overhead [https://streamable.com/rbvld](https://streamable.com/rbvld)
+0:51 - 0:53 Snap fingers, bends knees [https://streamable.com/tcjjc](https://streamable.com/tcjjc)
 
 [https://www.youtube.com/watch?v=oZhwagxWzOc](https://www.youtube.com/watch?v=oZhwagxWzOc)
-0:02 - 0:20, swirling hands to elbow pose
+0:02 - 0:20, swirling hands to elbow pose [https://streamable.com/f1d3t](https://streamable.com/f1d3t)
 
 [https://www.youtube.com/watch?v=08o6Z8PjTMM](https://www.youtube.com/watch?v=08o6Z8PjTMM)
-0:16 - 0:23, bear walking
+0:16 - 0:23, bear walking [https://streamable.com/j11e1](https://streamable.com/j11e1)
 
 [https://www.youtube.com/watch?v=aSGlLLQlwC8](https://www.youtube.com/watch?v=aSGlLLQlwC8)
-1:09 - 1:14, hops with falling arms 
-1:46 - 1:52, shuffling with flat arm raises/falls
+1:09 - 1:14, hops with falling arms  [https://streamable.com/zp31f](https://streamable.com/zp31f)
+1:46 - 1:52, [https://streamable.com/1xg0e](https://streamable.com/1xg0e)
 
 Rough timeline?
 
