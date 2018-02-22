@@ -13,7 +13,7 @@
 |Use case name|Enter initial user information
 |Triggering event|User wants to participate in the happy dance
 |Brief description|Allows researcher to enter user information in order to begin the dance session
-|Actors|User, Researcher, System
+|Actors| Researcher, System
 |Preconditions|System must be presenting the main menu
 |Postconditions|Dance session will begin
 |Input|Researcher enters user's age, gender, and happiness level
@@ -31,7 +31,7 @@
 |Use case name|System plays [happy dance](https://github.com/blavin/HappyDance/wiki/Glossary#h)
 |Triggering event|Researcher presses play button
 |Brief description|The system presents an avatar performing a happy dance for the user to follow
-|Actors|User, System, Researcher
+|Actors|System, Researcher
 |Preconditions|Researcher has entered user info
 |Output|Video of avatar performing happy dance with accompanying music
 |Normal Execution Path|1. System presents happy dance video with music
@@ -62,7 +62,7 @@
 |Use case name|Enter final user information
 |Triggering event|User has completed happy dance
 |Brief description|Allows researcher to enter final user information in order to complete session
-|Actors|User, Researcher, System
+|Actors|Researcher, System
 |Preconditions|System must be presenting the final menu
 |Postconditions|System will reset to main menu
 |Input|Researcher enters user's post dance happiness level
