@@ -4,6 +4,6 @@
 
 * [iGiselle](https://www.ualberta.ca/arts/faculty-news/2014/october/ballet-video-game-igiselle-unveiled) - A UofA ballet-based kinect video game to match a corresponding pose. 
 
-* [CPR] - A UofA unity-based CPR tracker, designed to provide feedback on a persons CPR pose.
+* CPR - A UofA unity-based CPR tracker, designed to provide feedback on a persons CPR pose.
 
-* [Dance Central] - A kinect released game focused on scoring a player by how closely they match a dance. 
+* Dance Central - A kinect released game focused on scoring a player by how closely they match a dance. 
