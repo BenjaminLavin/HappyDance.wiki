@@ -73,3 +73,20 @@
 |Exception Path|1. EP1
 ||2. EP2
 |Test| TDB
+
+
+|UC4|   |
+|---|---|
+|Use case name|Dynamic Backgrounds
+|Triggering event|User moves in a recognized pattern
+|Brief description|The User moves in a certain way which activates a trigger, and creates a dynamic event.
+|Actors|User, Researcher, System
+|Preconditions|System must be executing a certain dance move
+|Postconditions|System will reset and move to next move
+|Input|System recognizes a user's movements
+|Output|System dynamically changes the background
+|Normal Execution Path|1. User is following the dance
+||2. User activates the trigger depending on the move
+||3. The System registers the move and activates a dynamic element. 
+|Exception Path|1. EP2
+|Test| TDB
