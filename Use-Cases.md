@@ -75,7 +75,7 @@
 |Test| TDB
 
 
-|UC4|   |
+|UC5|   |
 |---|---|
 |Use case name|Dynamic Backgrounds
 |Triggering event|User moves in a recognized pattern
