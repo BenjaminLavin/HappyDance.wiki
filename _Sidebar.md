@@ -7,6 +7,7 @@
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
     * [Glossary](https://github.com/blavin/HappyDance/wiki/Glossary)
     * [References](https://github.com/blavin/HappyDance/wiki/References)
+* [Sprint 2](https://github.com/blavin/HappyDance/wiki/Sprint-1)
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
     * [Jan 19th](https://github.com/blavin/HappyDance/wiki/Jan-19th)
