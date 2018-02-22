@@ -41,6 +41,15 @@ Description: Not sure what shes doing, jerky side movements.
 1:09 - 1:14, hops with falling arms  [https://streamable.com/zp31f](https://streamable.com/zp31f)
 1:46 - 1:52, [https://streamable.com/1xg0e](https://streamable.com/1xg0e)
 
+Other:
+[https://www.youtube.com/watch?v=Qm1Tiw4Y0Es](https://www.youtube.com/watch?v=Qm1Tiw4Y0Es)
+
+[https://www.youtube.com/watch?v=Qm1Tiw4Y0Es](https://www.youtube.com/watch?v=Qm1Tiw4Y0Es) 0:22, 1:38 matches 1:35 of our music. / 0.50 matches start of our music. / 
+
+[https://www.youtube.com/watch?v=52pdktAMDe4](https://www.youtube.com/watch?v=52pdktAMDe4)
+
+
+
 Rough timeline?
 
 0:00 - 0:30 
