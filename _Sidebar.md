@@ -8,7 +8,10 @@
     * [Glossary](https://github.com/blavin/HappyDance/wiki/Glossary)
     * [References](https://github.com/blavin/HappyDance/wiki/References)
 * [Sprint 2](https://github.com/blavin/HappyDance/wiki/Sprint-2)
+    * [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
     * [User Flow](https://github.com/blavin/HappyDance/wiki/User-Flow)
+    * [UML Diagram](https://github.com/blavin/HappyDance/wiki/UML-Diagram)
+    * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
 
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
