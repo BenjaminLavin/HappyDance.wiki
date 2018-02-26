@@ -13,6 +13,8 @@
     * [User Flow](https://github.com/blavin/HappyDance/wiki/User-Flow)
     * [UML Diagram](https://github.com/blavin/HappyDance/wiki/UML-Diagram)
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
+    * [Test](https://github.com/blavin/HappyDance/tree/master/Happy%20Dance/tests)
+
 
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
