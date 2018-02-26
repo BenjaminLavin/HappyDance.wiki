@@ -1,1 +1,1 @@
-![](https://github.com/blavin/HappyDance/blob/41316e525c74c15140a42cc9befb432280bf269e/Documents/img/User%20Journey%20Flow%20Template%20-%20User%20Flow(5).png)
+![](https://github.com/blavin/HappyDance/blob/master/Documents/img/User%20Journey%20Flow%20Template%20-%20User%20Flow(5).png)
