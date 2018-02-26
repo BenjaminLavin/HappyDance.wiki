@@ -8,6 +8,7 @@
     * [Glossary](https://github.com/blavin/HappyDance/wiki/Glossary)
     * [References](https://github.com/blavin/HappyDance/wiki/References)
 * [Sprint 2](https://github.com/blavin/HappyDance/wiki/Sprint-2)
+    * [Use Cases](https://github.com/blavin/HappyDance/wiki/Use-Cases)
     * [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
     * [User Flow](https://github.com/blavin/HappyDance/wiki/User-Flow)
     * [UML Diagram](https://github.com/blavin/HappyDance/wiki/UML-Diagram)
