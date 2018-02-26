@@ -11,6 +11,7 @@
 |UC1|   |
 |---|---|
 |Use case name|Enter initial user information
+|Priority| MVP
 |Triggering event|User wants to participate in the happy dance
 |Brief description|Allows researcher to enter user information in order to begin the dance session
 |Actors| Researcher
@@ -23,12 +24,13 @@
 ||3. Researcher enters user's age, gender, and happiness level into the system
 ||4. Researcher presses play button
 |Exception Path|1. EP1
-|Test| TDB
+|Test| Unity Test Runner - Testing button works and new screen is prompted
 
 
 |UC2|   |
 |---|---|
 |Use case name|System plays [happy dance](https://github.com/blavin/HappyDance/wiki/Glossary#h)
+|Priority| MVP
 |Triggering event|Researcher presses play button
 |Brief description|The system presents an avatar performing a happy dance for the user to follow
 |Actors|Researcher
@@ -37,15 +39,16 @@
 |Normal Execution Path|1. System presents happy dance video with music
 ||2. Once video has ended, system transitions to end screen
 |Exception Path|1. EP2
-|Test| TDB
+|Test| Unity Test Runner - Entirety of the dance is played, or dance is stopped and able to restart.
 
 
 |UC3|   |
 |---|---|
 |Use case name|System tracks user poses
+|Priority| Optional
 |Triggering event|System starts dance session
 |Brief description|As the user dances, the system will track how accurately the user's poses are to the presented poses on screen
-|Actors|User, 
+|Actors|User,System
 |Preconditions|UC2
 |Input|User dance moves via [kinect](https://github.com/blavin/HappyDance/wiki/Glossary#k)
 |Output|Match/no match record for each pose on [csv](https://github.com/blavin/HappyDance/wiki/Glossary#c) file
@@ -54,12 +57,13 @@
 ||3. System monitors user dance moves via kinect and performs analysis on user joints to determine if user is performing correct pose
 ||4. System records match/no match for each pose along with overall match percentage on csv file
 |Exception Path|1. EP2
-|Test| TDB
+|Test| No formal tests, unit testing on the scripts
 
 
 |UC4|   |
 |---|---|
 |Use case name|Enter final user information
+|Priority| MVP
 |Triggering event|User has completed happy dance
 |Brief description|Allows researcher to enter final user information in order to complete session
 |Actors|Researcher
@@ -68,19 +72,20 @@
 |Input|Researcher enters user's post dance happiness level
 |Output|System updates csv file with post dance happiness level
 |Normal Execution Path|1. Researcher asks user for happiness level
-||2. Researcher happiness level into the system
+||2. Researcher enters ending happiness level into the system
 ||3. Researcher presses done button
 |Exception Path|1. EP1
 ||2. EP2
-|Test| TDB
+|Test|Unity Test Runner - Button prompt enters final information into a csv file.
 
 
 |UC5|   |
 |---|---|
 |Use case name|Dynamic Backgrounds
+|Priority| Delighter
 |Triggering event|User moves in a recognized pattern
 |Brief description|The User moves in a certain way which activates a trigger, and creates a dynamic event.
-|Actors|User,
+|Actors|User,System
 |Preconditions|System must be looking for a certain dance move
 |Postconditions|System will move to looking for next move
 |Input|System recognizes a user's movements
@@ -89,4 +94,4 @@
 ||2. User activates the trigger depending on the move
 ||3. The System registers the move and activates a dynamic element. 
 |Exception Path|1. EP2
-|Test| TDB
+|Test| Unit testing on functions, unity test program to register player movements 
