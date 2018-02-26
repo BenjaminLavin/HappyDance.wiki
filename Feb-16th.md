@@ -1,6 +1,6 @@
 friday 16th meeting with mashrura
 
-revise - Use cases update with mvp, add use case, 
+revise - Use cases need update with mvp, add use case dynamic background, 
 
 mockups - ok
 
