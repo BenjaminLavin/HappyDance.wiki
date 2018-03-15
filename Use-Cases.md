@@ -10,19 +10,17 @@
 ## Use Cases
 |UC1|   |
 |---|---|
-|Use case name|Enter initial user information
+|Use case name|Enter initial happiness information
 |Priority| MVP
 |Triggering event|User wants to participate in the happy dance
-|Brief description|Allows researcher to enter user information in order to begin the dance session
+|Brief description|Allows researcher to enter user happiness in order to begin the dance session
 |Actors| Researcher
 |Preconditions|System must be presenting the main menu
 |Postconditions|Dance session will begin
 |Input|Researcher enters user's age, gender, and happiness level
 |Output|System screen transitions to dance session
 |Normal Execution Path|1. User approaches happy dance [station](https://github.com/blavin/HappyDance/wiki/Glossary#s)
-||2. Researcher asks user for age, gender, and happiness level
-||3. Researcher enters user's age, gender, and happiness level into the system
-||4. Researcher presses play button
+||2. Researcher evaluates user's happiness and presses play button level
 |Exception Path|1. EP1
 |Test| Unity Test Runner - Testing button works and new screen is prompted
 
@@ -72,8 +70,8 @@
 |Input|Researcher enters user's post dance happiness level
 |Output|System updates csv file with post dance happiness level
 |Normal Execution Path|1. Researcher asks user for happiness level
-||2. Researcher enters ending happiness level into the system
-||3. Researcher presses done button
+||2. Researcher enters user's age, gender, and new happiness level into the system
+||3. Researcher presses update to export the data to the database component
 |Exception Path|1. EP1
 ||2. EP2
 |Test|Unity Test Runner - Button prompt enters final information into a csv file.
