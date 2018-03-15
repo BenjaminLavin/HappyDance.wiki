@@ -16,7 +16,7 @@
     * [Tests](https://github.com/blavin/HappyDance/tree/master/Happy%20Dance/tests)
 * [Sprint 3](https://github.com/blavin/HappyDance/wiki/Sprint-3)
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
-    * [Release Plan](https://github.com/blavin/HappyDance/wiki/Tests)
+    * [Tests](https://github.com/blavin/HappyDance/wiki/Tests)
 
 
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
