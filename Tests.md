@@ -13,7 +13,7 @@ With the difficulties of unity, automated testing can be a bit tricky. So we ran
 ![Dance4](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance4.PNG)
 
 
-For CSV Testing, our buttons are locked so we are testing the button port the info. 
+For CSV Testing, our buttons are locked so we are testing the button ports the info to a CSV. 
 ![Dance2](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVImport.PNG)
 ![Dance3](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVExport.PNG)
 
