@@ -16,6 +16,7 @@ With the difficulties of unity, automated testing can be a bit tricky. So we ran
 For CSV Testing, our buttons are locked so we are testing the button ports the info to a CSV. 
 ![Dance2](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVImport.PNG)
 ![Dance3](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVExport.PNG)
+put.
+Giving the correct final out
 
-Giving the correct final output.
 ![Dance4](https://github.com/blavin/HappyDance/blob/master/Documents/img/ExcelExample.PNG)
