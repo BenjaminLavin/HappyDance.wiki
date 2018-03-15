@@ -69,7 +69,7 @@
 |Postconditions|System will reset to main menu
 |Input|Researcher enters user's post dance happiness level
 |Output|System updates csv file with post dance happiness level
-|Normal Execution Path|1. Researcher asks user for happiness level
+|Normal Execution Path|1. Researcher asks user for new happiness level age, and gender
 ||2. Researcher enters user's age, gender, and new happiness level into the system
 ||3. Researcher presses update to export the data to the database component
 |Exception Path|1. EP1
