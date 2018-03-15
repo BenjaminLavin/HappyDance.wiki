@@ -1,8 +1,12 @@
 ## Automated Testing
+https://github.com/blavin/HappyDance/blob/master/Happy%20Dance/tests/UnitTest1.cs
 
-openFileTest() - is used to test the Dance File created from tracking the avatar. Checks if arbitrary thumb and spine are as should be. Also tests if the frame rate matches expected.
+openFileTest() - is used to test the Dance File created from tracking the avatar is correct. Checks if arbitrary thumb and spine positions are as should be. Also tests if the frame rate matches expected frames.
+
 
 ## Manual Testing 
+With the difficulties of unity, automated testing can be a bit tricky. So we ran four tests comparing the text file of the dance and the actual video stream of the dance for four dance moves. With a little bit of delay the text file shadows the video stream, showcasing the function printOutput() and GetVector3FromFile() are working. 
+
 ![Dance1](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance1.PNG)
 ![Dance2](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance2.png)
 ![Dance3](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance3.PNG)
