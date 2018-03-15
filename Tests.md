@@ -11,3 +11,11 @@ With the difficulties of unity, automated testing can be a bit tricky. So we ran
 ![Dance2](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance2.png)
 ![Dance3](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance3.PNG)
 ![Dance4](https://github.com/blavin/HappyDance/blob/master/Documents/img/Dance4.PNG)
+
+
+For CSV Testing, our buttons are locked so we are testing the button port the info. 
+![Dance2](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVImport.PNG)
+![Dance3](https://github.com/blavin/HappyDance/blob/master/Documents/img/CSVExport.PNG)
+
+Giving the correct final output.
+![Dance4](https://github.com/blavin/HappyDance/blob/master/Documents/img/ExcelExample.PNG)
