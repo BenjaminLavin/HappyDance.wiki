@@ -17,7 +17,10 @@
 * [Sprint 3](https://github.com/blavin/HappyDance/wiki/Sprint-3)
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
     * [Tests](https://github.com/blavin/HappyDance/wiki/Tests)
-
+* [Sprint 4](https://github.com/blavin/HappyDance/wiki/Sprint-3)
+    * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
+    * [Tests](https://github.com/blavin/HappyDance/wiki/Tests)
+    * [Deployment](https://github.com/blavin/HappyDance/wiki/Deployment)
 
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
