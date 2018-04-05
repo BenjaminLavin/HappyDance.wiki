@@ -30,9 +30,12 @@ Third Screen:
 After the Dance, the researcher will be able to enter the kids final happiness score, age, and sex. The researcher will be given three buttons. (Back Button) - restarts the game. (Create CSV)- creates a CSV for first time use, (Update CSV)- adds the users info to the CSV.
 
 # Back End 
-Dance - The Avatar will follow 4 dances after starting the second screen. 
+Dance - The Avatar will follow 4 dances after starting the second screen.
+ 
 Dynamic Background - The Environment has added features where if either the avatar or kinect user completes a move, elements can be triggered.
+
 Kinect Scoring - Throughout the dance, if the user matches the avatars move a scoring system will tally their final score out of 4.
+
 CSV - After the dance is done, the researcher has the option to create a new/update existing csv file with the participants age,sex,pre & post score.
 
 
