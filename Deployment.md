@@ -1,16 +1,24 @@
 This page will cover the deployment and operation of the program "HappyDance."
 
 To operate the client will 
-- need a modern windows or mac PC.
-- need a kinect to utilize the scoring features, however the dance will run without it.
+- need a modern windows or mac PC to run minimum features.
+- need a windows PC & kinect to utilize the scoring features, however the dance will run without it.
 
 To test the kinect and understand some of its components in the project.
 [https://developer.microsoft.com/en-us/windows/kinect](https://developer.microsoft.com/en-us/windows/kinect).
 
 To Download the Project see this link:
 - link here-
+To Download the Built Program see this link:
+- link here-
+
+To run the program, simply run the executable program.
+
+
 
 To run the program the researcher will need to operate the program in between dances.
+
+# Front End
 
 First Screen:
 Researcher will enter happiness scale and then press the play button to continue, or return to exit.
@@ -21,5 +29,10 @@ Displays the Entirety of the Dance, make sure user/kid is in front of the screen
 Third Screen:
 After the Dance, the researcher will be able to enter the kids final happiness score, age, and sex. The researcher will be given three buttons. (Back Button) - restarts the game. (Create CSV)- creates a CSV for first time use, (Update CSV)- adds the users info to the CSV.
 
+# Back End 
+Dance - The Avatar will follow 4 dances after starting the second screen. 
+Dynamic Background - The Environment has added features where if either the avatar or kinect user completes a move, elements can be triggered.
+Kinect Scoring - Throughout the dance, if the user matches the avatars move a scoring system will tally their final score out of 4.
+CSV - After the dance is done, the researcher has the option to create a new/update existing csv file with the participants age,sex,pre & post score.
 
 
