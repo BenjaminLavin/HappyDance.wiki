@@ -23,6 +23,8 @@ Giving the correct final output that our sliders/drop downs showed.
 
 
 # Avatar Dance Move Testing:
+We ran each of the dance moves individually to make sure they worked inside our scene before combining them. (Note, the frame rate is very low due to computer running program and OBS software.)
+
 
 Dance Move one -
 -insert link here-
