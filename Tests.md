@@ -20,3 +20,22 @@ For CSV Testing, our buttons are locked so we are testing the button ports the i
 Giving the correct final output that our sliders/drop downs showed.
 
 ![Dance4](https://github.com/blavin/HappyDance/blob/master/Documents/img/ExcelExample.PNG)
+
+
+# Avatar Dance Move Testing:
+
+Dance Move one -
+-insert link here-
+
+
+Dance Move two -
+-insert link here-
+
+
+Dance Move three -
+-insert link here-
+
+
+Dance Move four -
+-insert link here-
+
