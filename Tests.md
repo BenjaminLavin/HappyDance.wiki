@@ -27,17 +27,16 @@ We ran each of the dance moves individually to make sure they worked inside our 
 
 
 Dance Move one -
--insert link here-
+[https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-25-34.mp4](https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-25-34.mp4)
 
 
 Dance Move two -
--insert link here-
+[https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-26-57.mp4](https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-26-57.mp4)
 
 
 Dance Move three -
--insert link here-
+[https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-27-59.mp4](https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-27-59.mp4)
 
 
-Dance Move four -
--insert link here-
+Dance Move four -[https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-29-07.mp4](https://github.com/blavin/HappyDance/blob/master/Documents/2018-04-05%2019-29-07.mp4)
 
