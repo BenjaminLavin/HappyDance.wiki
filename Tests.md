@@ -2,7 +2,8 @@
 https://github.com/blavin/HappyDance/blob/master/Happy%20Dance/tests/UnitTest1.cs
 https://github.com/blavin/HappyDance/blob/master/Happy%20Dance/tests/CSVManager.cs
 openFileTest() - is used to test the Dance File created from tracking the avatar is correct. Checks if arbitrary thumb and spine positions are as should be. Also tests if the frame rate matches expected frames.
-MassTestCSV() - is used to test all possible combinations of slider and dropdown and runs 500+ export commands. run through a test scene:(https://github.com/blavin/HappyDance/blob/master/Happy%20Dance/tests/test-Export-Menu.unity)
+
+MassTestCSV() - is used to test all possible combinations of slider and dropdown and runs 500+ export commands. run through a test scene:(https://github.com/blavin/HappyDance/blob/master/Happy%20Dance/tests/test-Export-Menu.unity).
 
 
 ## Manual Testing 
