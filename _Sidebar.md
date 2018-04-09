@@ -21,6 +21,7 @@
     * [Release Plan](https://github.com/blavin/HappyDance/wiki/Release-Plan)
     * [Tests](https://github.com/blavin/HappyDance/wiki/Tests)
     * [Deployment](https://github.com/blavin/HappyDance/wiki/Deployment)
+    * [Storyboard](https://github.com/blavin/HappyDance/wiki/Storyboard)
 
 * [Meeting Minutes](https://github.com/blavin/HappyDance/wiki/Meeting-Minutes)
     * [Jan 17th](https://github.com/blavin/HappyDance/wiki/Jan-17th)
