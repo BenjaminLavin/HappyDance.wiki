@@ -14,7 +14,7 @@ The dance screen displays an avatar dancing along to a provided soundtrack in fr
 ## Completion Screen:
 Upon completion of the dance the participant is again presented with a scale to rank their current happiness levels, where the researcher can enter the final information before resetting to the welcome screen. Allows the completion of UC4 
 
-![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/happydancestoryboard3.png)
+![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/ExportStoryBoard.JPG)
 
 ## Overall Setup:
 ![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/happydancestoryboard4.png)
