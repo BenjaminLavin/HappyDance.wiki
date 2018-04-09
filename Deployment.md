@@ -12,6 +12,8 @@ To operate the client will
 
 To test the kinect and understand some of its components in the project.
 [https://developer.microsoft.com/en-us/windows/kinect](https://developer.microsoft.com/en-us/windows/kinect).
+To download SDK
+[https://www.microsoft.com/en-us/download/details.aspx?id=44561](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 
 To Download the Project see this link:
 - link here-
