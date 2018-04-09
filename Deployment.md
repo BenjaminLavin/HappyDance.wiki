@@ -19,7 +19,7 @@ Custom build from solution
 Guide: https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial/building-game
 
 ### User Manual 
--link-
+[https://github.com/blavin/HappyDance/blob/master/Documents/UserManual.pdf](https://github.com/blavin/HappyDance/blob/master/Documents/UserManual.pdf)
 
 To test the kinect and understand some of its components in the project.
 [https://developer.microsoft.com/en-us/windows/kinect](https://developer.microsoft.com/en-us/windows/kinect).
@@ -27,7 +27,8 @@ To download SDK
 [https://www.microsoft.com/en-us/download/details.aspx?id=44561](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 
 To Download the Project see this link:
-- link here-
+https://github.com/blavin/HappyDance/archive/master.zip (if you want to alter the program)
+
 To Download the Built Program see this link:
 - link here-
 
