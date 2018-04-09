@@ -12,8 +12,9 @@ To operate the client will
 Custom build from solution
 (Expert)
 - open unity file, with the official unity editor.
-- add Menu, MainScene, and Export menu to build order.** (in this order)**
-- start build as per instructions from following tutorial:
+- navigate to build settings in top left file drop down
+- add Menu, MainScene, and Export menu to build order. **(in this order)**
+- start a build as per instructions from following tutorial:
 
 Guide: https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial/building-game
 
