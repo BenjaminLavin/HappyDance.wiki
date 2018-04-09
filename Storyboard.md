@@ -17,4 +17,4 @@ Upon completion of the dance the participant is again presented with a scale to 
 ![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/ExportStoryBoard.JPG)
 
 ## Overall Setup:
-![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/happydancestoryboard4.png)
+![post](https://github.com/blavin/HappyDance/blob/master/Documents/img/happydancestoryboard4v2.png)
