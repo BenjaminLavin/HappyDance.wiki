@@ -10,7 +10,7 @@ To operate the client will
 - Run the Unity File in the master location
 
 Custom build from solution
-(Expert)
+**(Expert)**
 - open unity file, with the official unity editor.
 - navigate to build settings in top left file drop down
 - add Menu, MainScene, and Export menu to build order. **(in this order)**
