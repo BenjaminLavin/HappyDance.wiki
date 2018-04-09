@@ -6,7 +6,17 @@ To operate the client will
 - Kinect SDK(to utilize scoring features.)
 
 ### Installation Manual 
--link-
+- Download the build file at (Link).
+- Run the Unity File in the master location
+
+Custom build from solution
+(Expert)
+- open unity file, with the official unity editor.
+- add Menu, MainScene, and Export menu to build order.** (in this order)**
+- start build as per instructions from following tutorial:
+
+Guide: https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial/building-game
+
 ### User Manual 
 -link-
 
