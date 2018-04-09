@@ -2,8 +2,13 @@ This page will cover the deployment and operation of the program "HappyDance."
 
 To operate the client will 
 - need a modern windows or mac PC to run minimum features.
-- need a windows PC & kinect to utilize the scoring features, however the dance will run without it.
-- Kinect SDK
+- need a (windows PC & kinect to utilize the scoring features, however the dance will run without it) or Mac.
+- Kinect SDK(to utilize scoring features.)
+
+### Installation Manual 
+-link-
+### User Manual 
+-link-
 
 To test the kinect and understand some of its components in the project.
 [https://developer.microsoft.com/en-us/windows/kinect](https://developer.microsoft.com/en-us/windows/kinect).
