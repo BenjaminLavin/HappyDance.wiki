@@ -30,7 +30,7 @@ To Download the Project see this link:
 https://github.com/blavin/HappyDance/archive/master.zip (if you want to alter the program)
 
 To Download the Built Program see this link:
-- link here-
+https://github.com/blavin/HappyDance/tree/master/DynamEnv/WindowsBuild
 
 To open the kinect SDK Browser, download Kinect Studio, run kinect Studio, click the connect to service in top left. ( must be on to compare dance scores).
 
